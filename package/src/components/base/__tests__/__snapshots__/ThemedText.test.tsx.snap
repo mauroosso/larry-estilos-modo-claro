@@ -1,0 +1,18 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`renders correctly 1`] = `
+<Text
+  style={
+    [
+      {
+        "color": "#11181c",
+        "fontSize": 16,
+        "lineHeight": 24,
+      },
+      false,
+    ]
+  }
+>
+  Snapshot test!
+</Text>
+`;

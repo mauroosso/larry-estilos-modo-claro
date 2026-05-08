@@ -1,0 +1,59 @@
+{
+  "name": "@tecdata/native-ui-kit",
+  "version": "0.1.23",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "restricted"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "scripts": {
+    "build:types": "tsc --emitDeclarationOnly",
+    "build": "node esbuild.config.mjs && npm run build:types",
+    "check:types": "tsc --noEmit",
+    "dev": "node esbuild.config.mjs --watch",
+    "dev:types": "npm run build:types -- --watch",
+    "lint": "eslint src",
+    "release": "gh release create v$(jq -r '.version' package.json) --generate-notes",
+    "test": "jest src",
+    "prepare": "npm run build"
+  },
+  "repository": {
+    "url": "git+https://github.com/Tecdata/native-ui-kit.git",
+    "type": "git",
+    "directory": "package"
+  },
+  "devDependencies": {
+    "@testing-library/react-native": "^13.3.3",
+    "@types/jest": "^30.0.0",
+    "@types/react": "^19.1.0",
+    "babel-preset-expo": "^54.0.3",
+    "esbuild": "^0.25.10",
+    "eslint": "^9.36.0",
+    "jest": "^30.2.0",
+    "react": "19.1.0",
+    "react-native": "^0.81.4",
+    "react-native-svg": "^15.13.0",
+    "react-test-renderer": "19.1.0",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.45.0"
+  },
+  "peerDependencies": {
+    "react": ">=19.0.0",
+    "react-native": ">=0.81.4",
+    "react-native-svg": ">=15.11.2"
+  }
+}
