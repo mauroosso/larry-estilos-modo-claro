@@ -37,19 +37,19 @@
     "directory": "package"
   },
   "devDependencies": {
-    "@testing-library/react-native": "^13.3.3",
+    "@testing-library/react-native": "^14.0.0",
     "@types/jest": "^30.0.0",
     "@types/react": "^19.1.0",
-    "babel-preset-expo": "^54.0.3",
-    "esbuild": "^0.25.10",
-    "eslint": "^9.36.0",
-    "jest": "^30.2.0",
+    "babel-preset-expo": "^56.0.14",
+    "esbuild": "^0.28.0",
+    "eslint": "^10.4.1",
+    "jest": "^30.4.2",
     "react": "19.1.0",
     "react-native": "^0.81.4",
     "react-native-svg": "^15.13.0",
-    "react-test-renderer": "19.1.0",
-    "typescript": "^5.8.3",
-    "typescript-eslint": "^8.45.0"
+    "react-test-renderer": "19.2.7",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.60.1"
   },
   "peerDependencies": {
     "react": ">=19.0.0",
