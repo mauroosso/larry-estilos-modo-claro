@@ -11,7 +11,7 @@
     "web": "expo start --web"
   },
   "dependencies": {
-    "@expo/vector-icons": "^15.0.2",
+    "@expo/vector-icons": "^15.1.1",
     "@tecdata/native-ui-kit": "*",
     "expo": "~54.0.12",
     "expo-status-bar": "~3.0.8",
